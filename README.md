@@ -34,14 +34,6 @@
 
 ---
 
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Soracha1&show_icons=true&theme=tokyonight&hide_border=true" alt="Soracha1's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soracha1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
 ### 📫 How to reach me
 - **Email:** rewzazx@gmail.com
   
