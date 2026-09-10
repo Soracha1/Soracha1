@@ -8,10 +8,10 @@
 
 ---
 
-### 🔭 What I've been working on
-- 👗 **DressRental:** A web application for clothing rental services using **ASP.NET Core MVC** and **SQL Server**.
-- 🤖 **NewsAI:** An automated news filtering and summarization system using **LINE Chatbot**, **Make.com**, and **Gemini AI**.
-- 🦈 **SHARK SOUND:** Audio processing and frontend development using **React**.
+###  What I've been working on
+-  **DressRental:** A web application for clothing rental services using **ASP.NET Core MVC** and **SQL Server**.
+-  **NewsAI:** An automated news filtering and summarization system using **LINE Chatbot**, **Make.com**, and **Gemini AI**.
+-  **SHARK SOUND:** Audio processing and frontend development using **React**.
 
 ### 🛠️ Tech Stack & Tools
 <p align="left">
@@ -43,5 +43,5 @@
 ---
 
 ### 📫 How to reach me
-- **Email:** [ใส่ Email ของคุณที่นี่ เช่น example@gmail.com]
-- **LinkedIn:** [ใส่ลิงก์ LinkedIn ของคุณที่นี่ ถ้ามี]
+- **Email:** rewzazx@gmail.com
+  
