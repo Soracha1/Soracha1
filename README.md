@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Soracha! 👋</h1>
 
-<h3 align="center">🎓 Computer Science & Software Development Student @ Sripatum University | Based in Bangkok, Thailand 🇹🇭</h3>
+
 
 <p align="center">
   I am passionate about building full-stack web applications, database management, and integrating AI to create smart automation tools. I love exploring new technologies and building projects that solve real-world problems.
